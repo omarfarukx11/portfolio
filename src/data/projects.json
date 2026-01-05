@@ -1,0 +1,106 @@
+{
+  "projects": [
+    {
+      "id": "style-decor",
+      "title": "StyleDecor",
+      "image": "https://i.ibb.co/1tsD3cQV/Screenshot-2026-01-04-171147.png",
+      "type": "Interior Design Platform",
+      "gradient": "from-orange-100 to-amber-100 dark:from-orange-900/20 dark:to-amber-900/20",
+      "techStack": ["React 19", "Firebase", "TanStack Query", "Tailwind CSS v4", "Framer Motion"],
+      "description": "Modern interior design platform for visualising living spaces with interactive mapping and data tracking.",
+      "liveUrl": "https://style-decor-by-faruk.web.app",
+      "githubUrl": "https://github.com/omarfarukx11",
+      "fullTitle": "StyleDecor - Interior Design Platform",
+      "fullDescription": "StyleDecor is a modern, high-performance interior design platform designed to bridge the gap between professional decorators and clients. It focuses on high-quality visuals, interactive mapping, and seamless data management to help users visualize and manage their dream living spaces.",
+      "fullTechStack": ["React 19", "Firebase Auth", "TanStack Query", "Tailwind CSS v4", "Framer Motion", "Leaflet", "Recharts"],
+      "challenges": [
+        "Optimizing high-quality image rendering without sacrificing performance",
+        "Implementing server-state management with TanStack Query for smooth data fetching",
+        "Integrating interactive Leaflet maps for studio location tracking",
+        "Managing complex form validation with React Hook Form"
+      ],
+      "features": [
+        "Secure authentication powered by Firebase",
+        "Interactive studio mapping using Leaflet",
+        "Sleek data visualization with Recharts for service metrics",
+        "High-end animations via Framer Motion and Lottie",
+        "Performance-first UI built with Tailwind CSS v4",
+        "Optimized API calls and caching"
+      ],
+      "futureImprovements": [
+        "Implement a 3D room visualizer tool",
+        "Add an AI-powered furniture recommendation system",
+        "Integrate a direct messaging system between clients and designers",
+        "Develop a professional booking and payment gateway"
+      ]
+    },
+    {
+      "id": "study-mate",
+      "title": "StudyMate",
+      "image": "https://i.ibb.co/tTs5YFM6/Screenshot-2025-12-31-122915.png",
+      "type": "Collaborative Learning",
+      "gradient": "from-indigo-100 to-purple-100 dark:from-indigo-900/20 dark:to-purple-900/20",
+      "techStack": ["MERN Stack", "Firebase", "DaisyUI", "Axios", "React Router 7"],
+      "description": "Collaborative learning platform helping students find study partners with real-time profile fetching and filtering.",
+      "liveUrl": "https://study-mate-app-x11.web.app",
+      "githubUrl": "https://github.com/omarfarukx11",
+      "fullTitle": "StudyMate - Collaborative Learning Platform",
+      "fullDescription": "StudyMate is a modern web platform designed to bridge the gap between students. It allows users to connect, collaborate, and find the perfect study partners based on subjects and experience levels to achieve better learning outcomes together.",
+      "fullTechStack": ["React.js", "Node.js", "Express.js", "MongoDB", "Firebase Auth", "DaisyUI", "Axios", "React Router 7"],
+      "challenges": [
+        "Building a flexible search and filtering system for subjects and experience levels",
+        "Handling real-time data fetching for dynamic partner profiles",
+        "Implementing secure private routes for profile management",
+        "Ensuring a seamless dark/light mode transition across all components"
+      ],
+      "features": [
+        "Google Social and Email/Password Login via Firebase",
+        "Advanced subject search and experience-level filtering",
+        "Real-time partner profile dashboard",
+        "Private routes for managing partner requests",
+        "Full responsive design for mobile, tablet, and desktop",
+        "Interactive feedback using SweetAlert2"
+      ],
+      "futureImprovements": [
+        "Add a real-time group chat for study partners",
+        "Integrate a shared collaborative whiteboard",
+        "Implement a peer-review and rating system for partners",
+        "Add a 'Study Session' scheduler with calendar integration"
+      ]
+    },
+    {
+      "id": "hero-io",
+      "title": "Hero-IO",
+      "image": "https://i.ibb.co/rGLVF4G/Screenshot-2025-12-31-122841.png",
+      "type": "Game Service Website",
+      "gradient": "from-rose-100 to-red-100 dark:from-rose-900/20 dark:to-red-900/20",
+      "techStack": ["Vite", "Tailwind CSS v4", "Recharts", "DaisyUI v5", "React Toastify"],
+      "description": "High-performance gaming platform for discovering rare titles with integrated performance analytics and fast load times.",
+      "liveUrl": "https://hero-io-app.web.app",
+      "githubUrl": "https://github.com/omarfarukx11",
+      "fullTitle": "Hero-IO - Gaming Service Website",
+      "fullDescription": "Hero-IO is a high-performance platform dedicated to gamers looking for rare and 'lost' titles. Built for speed and security, it allows users to discover, track productivity, and download games through a sleek, modern interface.",
+      "fullTechStack": ["React 19", "Vite", "Tailwind CSS v4", "DaisyUI v5", "Recharts", "React Router 7", "React Toastify"],
+      "challenges": [
+        "Achieving ultra-fast load times using Vite and Tailwind v4",
+        "Visualizing complex gaming productivity trends with Recharts",
+        "Implementing smooth, no-reload navigation with React Router 7",
+        "Ensuring high-fidelity UI across various screen sizes"
+      ],
+      "features": [
+        "Performance analytics for productivity tracking",
+        "Lightning-fast game browsing and discovery",
+        "Instant feedback system with React Toastify notifications",
+        "Modern aesthetic with DaisyUI v5 components",
+        "Advanced dynamic client-side routing",
+        "Fully adaptive mobile-first design"
+      ],
+      "futureImprovements": [
+        "Implement a cloud-save feature for game progress",
+        "Add a community forum for discussing rare titles",
+        "Integrate a game achievement tracking system",
+        "Build a desktop application for direct downloads"
+      ]
+    }
+  ]
+}

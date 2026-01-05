@@ -1,0 +1,100 @@
+{
+  "projects": [
+    {
+      "id": "style-decor",
+      "title": "StyleDecor",
+      "type": "Interior Design Platform",
+      "image": "https://i.ibb.co.com/1tsD3cQV/Screenshot-2026-01-04-171147.png",
+      "gradient": "from-orange-100 to-amber-100 dark:from-orange-900/20 dark:to-amber-900/20",
+      "techStack": ["React 19", "Firebase", "TanStack Query", "Tailwind CSS v4", "Framer Motion", "Leaflet", "Recharts"],
+      "description": "A high-performance bridge between professional decorators and clients, focusing on high-quality visuals and interactive space management.",
+      "liveUrl": "https://style-decor-by-faruk.web.app",
+      "githubUrl": "https://github.com/omarfarukx11",
+      "details": {
+        "fullDescription": "StyleDecor is a modern interior design and home decor platform designed to help users visualize and manage their dream living spaces. It features optimized API calls and server-state management for a seamless professional experience.",
+        "challenges": [
+          "Implementing server-state management with TanStack Query for smooth data fetching",
+          "Integrating interactive Leaflet maps for studio location tracking",
+          "Managing high-end animations without compromising performance",
+          "Handling complex form validation for client project requirements"
+        ],
+        "features": [
+          "Secure Authentication via Firebase Auth",
+          "Interactive Mapping using Leaflet for studio sites",
+          "Data Visualization with Recharts for service metrics",
+          "High-end UI animations with Framer Motion and Lottie",
+          "Performance-first styling with Tailwind CSS v4"
+        ],
+        "futureImprovements": [
+          "Implement a 3D room visualizer tool",
+          "Add an AI-powered furniture color matching system",
+          "Develop a direct messaging bridge for clients and designers"
+        ]
+      }
+    },
+    {
+      "id": "study-mate",
+      "title": "StudyMate",
+      "type": "Collaborative Learning",
+      "image": "https://i.ibb.co.com/tTs5YFM6/Screenshot-2025-12-31-122915.png",
+      "gradient": "from-indigo-100 to-purple-100 dark:from-indigo-900/20 dark:to-purple-900/20",
+      "techStack": ["MERN Stack", "Firebase", "DaisyUI", "Axios", "React Router 7"],
+      "description": "A collaborative MERN platform designed to connect students with the perfect study partners to achieve better learning outcomes together.",
+      "liveUrl": "https://study-mate-app-x11.web.app",
+      "githubUrl": "https://github.com/omarfarukx11",
+      "details": {
+        "fullDescription": "StudyMate bridges the gap between students, allowing them to collaborate on subjects and find partners based on experience levels. It features real-time data fetching and a user-centric dashboard.",
+        "challenges": [
+          "Building a flexible search and filtering system for subjects",
+          "Handling real-time profile data fetching efficiently",
+          "Implementing secure private routes for user connections",
+          "Ensuring a seamless dark/light mode transition"
+        ],
+        "features": [
+          "Google Social and Email/Password Login",
+          "Advanced subject search and level filtering",
+          "Real-time partner profile dashboard",
+          "Secure private routes for profile management",
+          "Interactive notifications with SweetAlert2"
+        ],
+        "futureImprovements": [
+          "Add a real-time group chat for study circles",
+          "Integrate a collaborative shared whiteboard",
+          "Add a peer-review system for partners"
+        ]
+      }
+    },
+    {
+      "id": "hero-io",
+      "title": "Hero-IO",
+      "type": "Game Service Website",
+      "image": "https://i.ibb.co.com/rGLVF4G3/Screenshot-2025-12-31-122841.png",
+      "gradient": "from-rose-100 to-red-100 dark:from-rose-900/20 dark:to-red-900/20",
+      "techStack": ["Vite", "Tailwind CSS v4", "Recharts", "DaisyUI v5", "React Toastify"],
+      "description": "A high-performance gaming platform for discovering rare titles with integrated performance analytics and ultra-fast load times.",
+      "liveUrl": "https://hero-io-app.web.app",
+      "githubUrl": "https://github.com/omarfarukx11",
+      "details": {
+        "fullDescription": "Hero-IO is dedicated to gamers looking for rare and 'lost' titles. It prioritizes speed and security, providing a seamless experience for browsing and discovering gaming adventures.",
+        "challenges": [
+          "Achieving ultra-fast load times using Vite and Tailwind v4",
+          "Visualizing complex productivity trends with Recharts",
+          "Implementing smooth, no-reload navigation with React Router 7",
+          "Maintaining high-fidelity UI across mobile and desktop"
+        ],
+        "features": [
+          "Performance analytics for productivity tracking",
+          "Instant feedback with React Toastify",
+          "Modern aesthetic with DaisyUI v5 components",
+          "Advanced dynamic client-side routing",
+          "Fully adaptive mobile-first design"
+        ],
+        "futureImprovements": [
+          "Implement a cloud-save feature for game progress",
+          "Add a community forum for rare titles",
+          "Integrate an achievement tracking system"
+        ]
+      }
+    }
+  ]
+}
